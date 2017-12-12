@@ -4,8 +4,8 @@ There are three parameters in a block:
 * the next block 
 
 example: 
-> struct nlist {
+`struct nlist {
         struct nlist *next;
         char *name;
         char *defn;
-}
+};`
