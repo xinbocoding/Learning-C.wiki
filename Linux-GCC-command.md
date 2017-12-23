@@ -1,0 +1,1 @@
+[GCC command](http://www.cnblogs.com/ggjucheng/archive/2011/12/14/2287738.html)
